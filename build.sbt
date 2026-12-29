@@ -42,7 +42,7 @@ lazy val core = project
     libraryDependencies ++= Seq(
       "com.lihaoyi" %% "sourcecode" % "0.4.6",
       "org.typelevel" %% "cats-free" % "2.13.0",
-      "org.typelevel" %% "cats-effect" % "3.7.1",
+      "org.typelevel" %% "cats-effect" % "3.7.2",
       ScalaTest % Test
     )
   )
